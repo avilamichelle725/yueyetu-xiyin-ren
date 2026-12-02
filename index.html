@@ -846,7 +846,7 @@ function showResult(){
     row.children[2].textContent=v+' 分';
     dims.appendChild(row);
   });
-  document.getElementById('aPath').textContent='16 道题、八大磁场维度交叉计分后，你的「'+DIM_NAMES[state.top3[0]]+'」共振最强（'+state.scores[state.top3[0]]+' 分），「'+DIM_NAMES[state.top3[1]]+'」「'+DIM_NAMES[state.top3[2]]+'」紧随其后，三条磁场线交叉锁定吸引类型「'+fam.name+'」；第二层再把你的 16 次选择换算成作答指纹，从该类型的六张人物卡中，定格到与你指纹共振的「'+r.signal+'」这一张。信号一致性校验：16 题中有 '+state.maxTally+' 题指向同一类磁场偏好，本次测算置信度 '+state.conf+'%，属于「高置信」一档。';
+  document.getElementById('aPath').textContent='16 道题、八大磁场维度交叉计分后，你的「'+DIM_NAMES[state.top3[0]]+'」共振最强（'+state.scores[state.top3[0]]+' 分），「'+DIM_NAMES[state.top3[1]]+'」「'+DIM_NAMES[state.top3[2]]+'」紧随其后，三条磁场线交叉锁定吸引类型「'+fam.name+'」；第二层再把你的 16 次选择换算成作答指纹，从该类型的人物卡中，定格到与你指纹共振的「'+r.signal+'」这一张。信号一致性校验：16 题中有 '+state.maxTally+' 题指向同一类磁场偏好，本次测算置信度 '+state.conf+'%，属于「高置信」一档。';
   var weeks=document.getElementById('aWeeks'); weeks.innerHTML='';
   fam.weeks.forEach(function(w){
     var d=document.createElement('div'); d.className='a-season';
